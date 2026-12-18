@@ -59,3 +59,6 @@ The plugin is now active in your project.
     - The project is signed with a release keystore
 
 Export settings must match your Google Play configuration for billing to work correctly.
+
+If the project also has an Android preset for another store (e.g. Amazon Appstore), turn off
+`google_play_billing/enabled` in that preset: the plugin and the Google Play Billing Library are then left out of it.
