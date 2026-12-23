@@ -137,8 +137,8 @@ object Utils {
 		val rental = offer.rentalDetails
 		if (rental != null) {
 			val rentalDict = Dictionary()
-			rentalDict["start_time_millis"] = rental.rentalPeriod
-			rentalDict["end_time_millis"] = rental.rentalExpirationPeriod
+			rentalDict["rental_period"] = rental.rentalPeriod
+			rentalDict["rental_expiration_period"] = rental.rentalExpirationPeriod
 			dict["rental_details"] = rentalDict
 		} else {
 			dict["rental_details"] = null
