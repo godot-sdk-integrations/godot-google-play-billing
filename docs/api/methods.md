@@ -308,6 +308,11 @@ Updates an **existing subscription** to a new subscription product or plan.
 
 **Emits** the [`on_purchase_updated`](signals.md#on_purchase_updated) signal.
 
+!!! note
+    When switching between auto-renewing base plans of the **same subscription** (`old_product_id` equals `new_product_id`), Google Play
+    only accepts `CHARGE_FULL_PRICE` and `WITHOUT_PRORATION`. With any other mode the purchase fails and an error is shown to the user.
+    See [Resubscribe or switch plans within the same subscription](https://developer.android.com/google/play/billing/subscriptions).
+
 **Example**
 
 ```gdscript
